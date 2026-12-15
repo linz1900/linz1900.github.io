@@ -1,0 +1,10 @@
+@media screen{
+html.dark{color-scheme:dark}html.dark body{--ink:#eee;--muted:#bbc6cc;--accent:#98d3cb;--paper:#1b1c1e;background:#1b1c1e;color:#eee}
+html.dark main article{background:#26272a;border-color:#393b40}
+html.dark :is(p,footer,.meta,small,figcaption,header,nav,main .bar a,strong){color:#cdced2}
+html.dark :is(.meta a,a:hover,body>article a,body>article h4){color:#94d6d1}
+html.dark figure .control{color:#1b3540}html.dark .control button{color:#116961}
+html.dark figure .steps{color:#ddd}
+}
+button.theme{background:none;border:0;cursor:pointer;color:inherit;line-height:1;padding:4px;font-size:18px}
+@media print{button.theme{display:none}}
